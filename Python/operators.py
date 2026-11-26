@@ -49,3 +49,13 @@ b = 6
 a -= b
 a = 8
 a = a - b
+
+# 4. Logical and operator
+# a. and
+# b. or
+# c. not
+
+
+# 5. Special operator
+# a. in  (sensitive R != r)
+# b. is  (both are at same memory location or not)
